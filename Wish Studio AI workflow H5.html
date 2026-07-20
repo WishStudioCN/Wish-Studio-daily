@@ -13,43 +13,119 @@ html{background:#f5f1e8}
 }
 
 html[data-export="standalone-h5"]{background:#11110f}
-html[data-export="standalone-h5"] body{background:#11110f}
+html[data-export="standalone-h5"] body{background:#11110f;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html[data-export="standalone-h5"] .quant-page{width:100%;max-width:480px;margin:0 auto;background:#f5f1e8;box-shadow:0 0 60px rgba(0,0,0,.25)}
-html[data-export="standalone-h5"] .quant-nav{top:8px;width:calc(100% - 16px);max-width:464px;min-height:54px;padding:0 12px}
+html[data-export="standalone-h5"] .quant-page *{min-width:0}
+html[data-export="standalone-h5"] .quant-page h1,html[data-export="standalone-h5"] .quant-page h2,html[data-export="standalone-h5"] .quant-page h3,html[data-export="standalone-h5"] .quant-page h4,html[data-export="standalone-h5"] .quant-page p{overflow-wrap:anywhere}
+html[data-export="standalone-h5"] .quant-nav{top:6px;width:calc(100% - 12px);max-width:468px;min-height:42px;padding:0 8px;border-radius:11px;font-size:7px}
 html[data-export="standalone-h5"] .quant-nav>div{display:none}
-html[data-export="standalone-h5"] .quant-nav button{padding:9px 11px}
-html[data-export="standalone-h5"] .quant-hero{min-height:1180px;padding:120px 20px 35px}
+html[data-export="standalone-h5"] .quant-nav>a{gap:6px}
+html[data-export="standalone-h5"] .quant-nav img{width:26px;height:26px;border-radius:5px}
+html[data-export="standalone-h5"] .quant-nav button{padding:7px 9px;font-size:7px;border-radius:7px}
+html[data-export="standalone-h5"] .quant-hero{min-height:760px;padding:74px 14px 22px;background-size:cover;background-position:center}
+html[data-export="standalone-h5"] .hero-topline{padding-bottom:10px;font-size:6.5px;letter-spacing:.1em}
 html[data-export="standalone-h5"] .hero-topline span:nth-child(2){display:none}
-html[data-export="standalone-h5"] .hero-copy{width:100%;margin-top:74px}
-html[data-export="standalone-h5"] .hero-copy h1{font-size:52px;white-space:normal;gap:13px}
-html[data-export="standalone-h5"] .hero-title-en{font-size:58px}
-html[data-export="standalone-h5"] .hero-title-cn{font-size:34px;letter-spacing:.075em}
-html[data-export="standalone-h5"] .hero-progress{position:relative;right:auto;top:auto;width:300px;max-width:100%;margin-top:70px;padding:43px}
-html[data-export="standalone-h5"] .hero-progress>b{font-size:84px}
-html[data-export="standalone-h5"] .cover-slogan{left:20px;right:20px;bottom:260px;grid-template-columns:1fr;gap:10px}
-html[data-export="standalone-h5"] .cover-slogan p,html[data-export="standalone-h5"] .cover-slogan span{justify-self:start;font-size:15px}
-html[data-export="standalone-h5"] .hero-pulse{left:20px;right:20px;grid-template-columns:repeat(2,1fr)}
-html[data-export="standalone-h5"] .hero-pulse>span{font-size:23px}
-html[data-export="standalone-h5"] .hero-pulse>span:last-child{display:none}
-html[data-export="standalone-h5"] .quant-section{width:calc(100% - 36px);padding:90px 0}
-html[data-export="standalone-h5"] .priority-section,html[data-export="standalone-h5"] .week-section,html[data-export="standalone-h5"] .governance-section{width:100%;padding:90px 18px}
-html[data-export="standalone-h5"] .section-code{position:static;margin-bottom:35px}
-html[data-export="standalone-h5"] .section-heading,html[data-export="standalone-h5"] .priority-section .section-heading,html[data-export="standalone-h5"] .week-section .section-heading,html[data-export="standalone-h5"] .governance-section .section-heading{margin-left:0;grid-template-columns:1fr}
-html[data-export="standalone-h5"] .section-heading h2{font-size:46px;margin-bottom:20px}
-html[data-export="standalone-h5"] .section-heading>p:last-child{margin-bottom:40px}
+html[data-export="standalone-h5"] .hero-brand{gap:6px}
+html[data-export="standalone-h5"] .hero-brand img{width:28px;height:28px;border-radius:5px}
+html[data-export="standalone-h5"] .hero-brand b{display:block;font-size:7px}
+html[data-export="standalone-h5"] .hero-copy{width:58%;margin-top:48px}
+html[data-export="standalone-h5"] .hero-copy>p:first-child{margin-bottom:10px;font-size:7px;letter-spacing:.12em}
+html[data-export="standalone-h5"] .hero-copy h1{white-space:normal;gap:8px}
+html[data-export="standalone-h5"] .hero-title-en{font-size:37px;line-height:.96}
+html[data-export="standalone-h5"] .hero-title-cn{font-size:20px;line-height:1.18;letter-spacing:.055em}
+html[data-export="standalone-h5"] .hero-intro{max-width:225px;margin-top:18px;font-size:8.5px;line-height:1.7;letter-spacing:.025em}
+html[data-export="standalone-h5"] .hero-progress{position:absolute;right:14px;top:176px;width:132px;max-width:none;aspect-ratio:auto;margin:0;padding:10px 0;background:transparent}
+html[data-export="standalone-h5"] .hero-progress>span{width:auto;font-size:8px;letter-spacing:.12em}
+html[data-export="standalone-h5"] .hero-progress>b{gap:4px;margin:8px 0;font-size:52px}
+html[data-export="standalone-h5"] .hero-progress>b small{font-size:15px}
+html[data-export="standalone-h5"] .hero-progress>.maturity-track{height:5px;margin:10px 0 9px}
+html[data-export="standalone-h5"] .hero-progress>p{font-size:8px;line-height:1.45}
+html[data-export="standalone-h5"] .hero-progress>small{font-size:5.5px;line-height:1.5;white-space:normal}
+html[data-export="standalone-h5"] .cover-slogan{left:14px;right:14px;bottom:126px;grid-template-columns:1fr 1fr;gap:14px}
+html[data-export="standalone-h5"] .cover-slogan p,html[data-export="standalone-h5"] .cover-slogan span{font-size:8px}
+html[data-export="standalone-h5"] .cover-slogan p{justify-self:end}
+html[data-export="standalone-h5"] .cover-slogan span{justify-self:start}
+html[data-export="standalone-h5"] .hero-pulse{left:14px;right:14px;bottom:20px;grid-template-columns:repeat(5,1fr)}
+html[data-export="standalone-h5"] .hero-pulse>span{padding:10px 6px;font-size:15px}
+html[data-export="standalone-h5"] .hero-pulse>span:last-child{display:block}
+html[data-export="standalone-h5"] .hero-pulse small{margin-top:4px;font-size:6.5px;letter-spacing:.06em}
+html[data-export="standalone-h5"] .quant-section{width:calc(100% - 24px);padding:44px 0}
+html[data-export="standalone-h5"] .priority-section,html[data-export="standalone-h5"] .week-section,html[data-export="standalone-h5"] .governance-section{width:100%;padding:44px 12px}
+html[data-export="standalone-h5"] .section-code{position:static;margin-bottom:18px;gap:7px}
+html[data-export="standalone-h5"] .section-code b{font-size:7px}
+html[data-export="standalone-h5"] .section-code span{font-size:6.5px}
+html[data-export="standalone-h5"] .section-heading,html[data-export="standalone-h5"] .priority-section .section-heading,html[data-export="standalone-h5"] .week-section .section-heading,html[data-export="standalone-h5"] .governance-section .section-heading{margin-left:0;grid-template-columns:1fr .45fr;gap:18px}
+html[data-export="standalone-h5"] .section-heading>p:first-child{font-size:7px;letter-spacing:.1em}
+html[data-export="standalone-h5"] .section-heading h2,html[data-export="standalone-h5"] .progress-section .section-heading h2{margin:8px 0 22px;font-size:24px;line-height:1.2;letter-spacing:.025em;white-space:normal}
+html[data-export="standalone-h5"] .section-heading>p:last-child{margin:0 0 24px;font-size:8.5px;line-height:1.65}
 html[data-export="standalone-h5"] .evolution-chain,html[data-export="standalone-h5"] .blueprint-outcome,html[data-export="standalone-h5"] .priority-table,html[data-export="standalone-h5"] .layer-stack,html[data-export="standalone-h5"] .progress-legend,html[data-export="standalone-h5"] .week-summary,html[data-export="standalone-h5"] .week-timeline,html[data-export="standalone-h5"] .week-insight,html[data-export="standalone-h5"] .roadmap-grid,html[data-export="standalone-h5"] .next-actions,html[data-export="standalone-h5"] .governance-grid,html[data-export="standalone-h5"] .metric-strip{margin-left:0}
-html[data-export="standalone-h5"] .evolution-chain{grid-template-columns:1fr 1fr}
-html[data-export="standalone-h5"] .blueprint-outcome>div{grid-template-columns:1fr 1fr}
-html[data-export="standalone-h5"] .module-grid,html[data-export="standalone-h5"] .week-summary,html[data-export="standalone-h5"] .roadmap-grid,html[data-export="standalone-h5"] .governance-grid{grid-template-columns:1fr}
-html[data-export="standalone-h5"] .progress-legend{align-items:flex-start;flex-direction:column}
-html[data-export="standalone-h5"] .progress-legend b{margin-left:0}
-html[data-export="standalone-h5"] .week-timeline{grid-template-columns:1fr 1fr}
-html[data-export="standalone-h5"] .week-insight{grid-template-columns:1fr}
-html[data-export="standalone-h5"] .next-actions{grid-template-columns:1fr}
-html[data-export="standalone-h5"] .next-actions article{padding:14px 0;border-left:0;border-top:1px solid var(--line)}
-html[data-export="standalone-h5"] .priority-table>div{grid-template-columns:38px 1fr 65px}
-html[data-export="standalone-h5"] .priority-table>div>*:nth-child(4),html[data-export="standalone-h5"] .priority-table>div>*:nth-child(5),html[data-export="standalone-h5"] .priority-table>div>*:last-child{display:none}
-html[data-export="standalone-h5"] .quant-footer{grid-template-columns:55px 1fr}
-html[data-export="standalone-h5"] .quant-footer img{width:55px}
-html[data-export="standalone-h5"] .footer-slogan,html[data-export="standalone-h5"] .quant-footer>span{grid-column:1/-1;text-align:left}
+html[data-export="standalone-h5"] .evolution-chain{grid-template-columns:repeat(4,1fr)}
+html[data-export="standalone-h5"] .evolution-chain article{min-height:120px;padding:10px 8px}
+html[data-export="standalone-h5"] .evolution-chain span{font-size:7px}
+html[data-export="standalone-h5"] .evolution-chain b{font-size:10px}
+html[data-export="standalone-h5"] .evolution-chain p{min-height:0;margin-top:7px;font-size:7.5px;line-height:1.45}
+html[data-export="standalone-h5"] .blueprint-outcome{margin-top:14px;padding:18px;border-radius:12px}
+html[data-export="standalone-h5"] .blueprint-outcome>p{font-size:7px}
+html[data-export="standalone-h5"] .blueprint-outcome h3{margin:24px 0 16px;font-size:18px;line-height:1.35}
+html[data-export="standalone-h5"] .blueprint-outcome>div{grid-template-columns:repeat(4,1fr)}
+html[data-export="standalone-h5"] .blueprint-outcome span{padding:10px 6px;font-size:7.5px}
+html[data-export="standalone-h5"] .priority-table>div{grid-template-columns:24px minmax(0,1fr) 42px 68px;gap:5px;padding:9px 3px}
+html[data-export="standalone-h5"] .priority-table>div>*:nth-child(4),html[data-export="standalone-h5"] .priority-table>div>*:nth-child(5){display:none}
+html[data-export="standalone-h5"] .priority-table>div>*:last-child{display:block!important}
+html[data-export="standalone-h5"] .priority-table strong{font-size:8.5px}
+html[data-export="standalone-h5"] .priority-table b,html[data-export="standalone-h5"] .priority-table em,html[data-export="standalone-h5"] .priority-table i{font-size:7.5px}
+html[data-export="standalone-h5"] .priority-table small{padding:4px 5px;font-size:6.5px}
+html[data-export="standalone-h5"] .system-layer{margin-bottom:8px;padding:10px;border-radius:12px}
+html[data-export="standalone-h5"] .layer-title{gap:8px;padding:2px 2px 10px}
+html[data-export="standalone-h5"] .layer-title>b{width:28px;height:28px;border-radius:7px;font-size:9px}
+html[data-export="standalone-h5"] .layer-title h3{margin-bottom:2px;font-size:10px}
+html[data-export="standalone-h5"] .layer-title p{font-size:7px}
+html[data-export="standalone-h5"] .layer-title>span{font-size:15px}
+html[data-export="standalone-h5"] .module-grid{grid-template-columns:repeat(2,1fr);gap:4px}
+html[data-export="standalone-h5"] .module{min-height:112px;padding:10px;border-radius:8px}
+html[data-export="standalone-h5"] .module>div{font-size:6.5px}
+html[data-export="standalone-h5"] .module h4{margin:auto 0 6px;font-size:10px;line-height:1.35}
+html[data-export="standalone-h5"] .module p{min-height:0;font-size:7.5px;line-height:1.5}
+html[data-export="standalone-h5"] .progress-legend{align-items:center;flex-direction:row;flex-wrap:wrap;gap:10px;font-size:7.5px}
+html[data-export="standalone-h5"] .progress-legend b{margin-left:auto;font-size:10px}
+html[data-export="standalone-h5"] .week-summary{grid-template-columns:repeat(2,1fr);gap:4px}
+html[data-export="standalone-h5"] .week-summary article{min-height:120px;padding:12px;border-radius:9px}
+html[data-export="standalone-h5"] .week-summary b{font-size:38px}
+html[data-export="standalone-h5"] .week-summary span{font-size:9px}
+html[data-export="standalone-h5"] .week-summary p{min-height:0;font-size:7.5px;line-height:1.5}
+html[data-export="standalone-h5"] .week-timeline{margin-top:32px;grid-template-columns:repeat(4,1fr)}
+html[data-export="standalone-h5"] .week-timeline article{min-height:160px;padding:16px 8px}
+html[data-export="standalone-h5"] .week-timeline time{font-size:7px}
+html[data-export="standalone-h5"] .week-timeline i{left:8px;width:7px;height:7px}
+html[data-export="standalone-h5"] .week-timeline h3{margin:40px 0 7px;font-size:9px}
+html[data-export="standalone-h5"] .week-timeline p{font-size:7px;line-height:1.45}
+html[data-export="standalone-h5"] .week-insight{grid-template-columns:.35fr 1fr .6fr;gap:14px;margin-top:16px;padding:20px;border-radius:12px}
+html[data-export="standalone-h5"] .week-insight>span{font-size:6.5px}
+html[data-export="standalone-h5"] .week-insight h3{font-size:16px;line-height:1.25}
+html[data-export="standalone-h5"] .week-insight p{font-size:7.5px;line-height:1.55}
+html[data-export="standalone-h5"] .roadmap-grid{grid-template-columns:repeat(3,1fr);gap:4px}
+html[data-export="standalone-h5"] .month{min-height:245px;padding:12px;border-radius:10px}
+html[data-export="standalone-h5"] .month>span{font-size:6.5px}
+html[data-export="standalone-h5"] .month>b{margin:20px 0 38px;font-size:48px}
+html[data-export="standalone-h5"] .month h3{font-size:13px}
+html[data-export="standalone-h5"] .month ul{font-size:8px;line-height:1.6}
+html[data-export="standalone-h5"] .next-actions{grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px;padding:14px}
+html[data-export="standalone-h5"] .next-actions>span{grid-column:1/-1;font-size:7px}
+html[data-export="standalone-h5"] .next-actions article{padding:0 0 0 8px;border-top:0;border-left:1px solid var(--line)}
+html[data-export="standalone-h5"] .next-actions b{font-size:7px}
+html[data-export="standalone-h5"] .next-actions h3{font-size:9px}
+html[data-export="standalone-h5"] .next-actions p{font-size:7.5px;line-height:1.5}
+html[data-export="standalone-h5"] .governance-grid{grid-template-columns:repeat(2,1fr);gap:4px}
+html[data-export="standalone-h5"] .governance-grid article{min-height:160px;padding:12px;border-radius:9px}
+html[data-export="standalone-h5"] .governance-grid article>b{width:28px;height:28px;font-size:10px}
+html[data-export="standalone-h5"] .governance-grid h3{font-size:10px}
+html[data-export="standalone-h5"] .governance-grid p{font-size:8px;line-height:1.55}
+html[data-export="standalone-h5"] .metric-strip{gap:4px;margin-top:10px}
+html[data-export="standalone-h5"] .metric-strip span{padding:6px 8px;font-size:7px}
+html[data-export="standalone-h5"] .quant-footer{padding:28px 14px;grid-template-columns:35px 1fr 1fr 1fr;gap:10px}
+html[data-export="standalone-h5"] .quant-footer img{width:35px;border-radius:5px}
+html[data-export="standalone-h5"] .quant-footer>div b{font-size:11px}
+html[data-export="standalone-h5"] .quant-footer>div span,html[data-export="standalone-h5"] .quant-footer>span{font-size:6.5px}
+html[data-export="standalone-h5"] .footer-slogan{grid-column:auto;text-align:center;font-size:13px}
+html[data-export="standalone-h5"] .quant-footer>span{grid-column:auto;text-align:right}
 </style></head><body><main class="quant-page"><nav class="quant-nav"><a href="#top"><img src="assets/embedded/bde38e40f56187899c9d.png" alt="Wish Studio"/><span>WISH STUDIO 工作流 · AI 自我炼化</span></a><div><a href="#blueprint">全景蓝图</a><a href="#progress">完成度</a><a href="#week">近期成果</a><a href="#roadmap">90天路线</a></div><button onclick="window.print()">打印展板 ↗</button></nav><header id="top" class="quant-hero"><div class="hero-grid"></div><div class="hero-topline"><span class="hero-brand"><img src="assets/embedded/bde38e40f56187899c9d.png" alt="Wish Studio Logo"/><b>WISH STUDIO</b></span><span>WORKFLOW · AI SELF-REFINEMENT</span><span>2026.07.20 / BOARD 03</span></div><div class="hero-copy"><p>WISH STUDIO WORKFLOW / AI SELF-REFINEMENT</p><h1><span class="hero-title-en">Wish Studio</span><span class="hero-title-cn">工作流 · AI 自我炼化</span></h1><p class="hero-intro">把每天的工作变成可以进化的系统。不是监控每一次点击，而是持续记录真正影响项目质量和经营效率的结果；再把高频工作变成可复用、可控制、可验收的 AI 技能。</p></div><div class="hero-progress"><span>当前 AI 化成熟度</span><b><strong>24</strong><small>%</small></b><div class="maturity-track"><i></i></div><p>4 项单点流程技能已投入使用</p><small>按数据入口、覆盖范围、自动化深度与闭环程度加权评估</small></div><div class="cover-slogan"><p>Best Wish For You</p><span>所愿皆为你</span></div><div class="hero-pulse"><span>2,126<small>历史待办</small></span><span>93<small>项目清单</small></span><span>35<small>标准节点</small></span><span>4<small>固定技能</small></span><span>6<small>日报归档</small></span></div></header><section id="blueprint" class="quant-section blueprint-section"><div class="section-code"><b>01</b><span>MASTER BLUEPRINT<br/>最初蓝图</span></div><div class="section-heading"><p>远景 / THE TARGET STATE</p><h2>统一入口到定期复盘，<br/>构成一条完整的自我进化链。</h2><p>最终目标不是“多让 AI 做几个文件”，而是让项目推进、成果生产、质量检查、人工审批和经营复盘形成可持续的数据闭环。</p></div><div class="evolution-chain"><article><span>01</span><b>统一入口</b><p>提醒事项、文件、会议、聊天与项目资料</p></article><article><span>02</span><b>自动整理</b><p>识别项目、阶段、负责人、截止日期与风险</p></article><article><span>03</span><b>模板生产</b><p>日报、任务单、启动包、提报与台账</p></article><article><span>04</span><b>自动检查</b><p>缺项、矛盾、计算、版本和关闭状态</p></article><article><span>05</span><b>人工审批</b><p>设计判断、金额、合同、发布与工程签发</p></article><article><span>06</span><b>数据留存</b><p>完成周期、返工、等待、回款与 AI 参与率</p></article><article><span>07</span><b>定期复盘</b><p>日报沉淀方法，周报调整系统，月报判断经营</p></article></div><div class="blueprint-outcome"><p>最终图景</p><h3>每一项工作都能回答四个问题：</h3><div><span>现在在哪里？</span><span>下一步做什么？</span><span>AI 能做到哪一步？</span><span>结果是否比上次更好？</span></div></div></section><section class="quant-section priority-section"><div class="section-code inverse"><b>02</b><span>ROI PRIORITIES<br/>收益优先级</span></div><div class="section-heading light-heading"><p>先做高频、高收益、可控的工作</p><h2>从整理与起草开始，<br/>逐步开放执行权限。</h2></div><div class="priority-table"><div class="priority-head"><span>排名</span><span>计划固化的工作</span><span>效率收益</span><span>风险</span><span>自动化</span><span>当前状态</span></div><div class="planned-row"><b>01</b><span>每日任务驾驶舱与项目排程</span><strong>极高</strong><em>低</em><i>80%</i><small>待建设</small></div><div class="planned-row"><b>02</b><span>客户意见整理成修改任务单</span><strong>极高</strong><em>中低</em><i>80%</i><small>待建设</small></div><div class="partial-row"><b>03</b><span>新项目启动包</span><strong>极高</strong><em>低</em><i>85%</i><small>建项目录已完成</small></div><div class="partial-row"><b>04</b><span>方案汇报文本与 PPT</span><strong>高</strong><em>中</em><i>60%</i><small>品牌提案已完成真实任务，待固化</small></div><div class="planned-row"><b>05</b><span>图纸、材料与软装清单检查</span><strong>高</strong><em>中高</em><i>50%</i><small>待建设</small></div><div class="planned-row"><b>06</b><span>报价、请款、回款与发票台账</span><strong>极高</strong><em>高</em><i>40%</i><small>待建设</small></div><div class="partial-row"><b>07</b><span>项目宣发与内容矩阵</span><strong>高</strong><em>低</em><i>80%</i><small>视频子流程已完成</small></div><div class="planned-row"><b>08</b><span>项目收尾、结算与归档</span><strong>高</strong><em>中</em><i>70%</i><small>待建设</small></div><div class="planned-row"><b>09</b><span>合同、行政与经营事务</span><strong>中高</strong><em>高</em><i>40%</i><small>待建设</small></div><div class="planned-row"><b>10</b><span>材料、供应商和案例研究</span><strong>中高</strong><em>中</em><i>60%</i><small>待建设</small></div><div class="partial-row"><b>11</b><span>意向图、视觉概念与动画构思</span><strong>中高</strong><em>中</em><i>50%</i><small>视觉概念已完成真实任务，待固化</small></div><div class="partial-row"><b>12</b><span>跨软件点击、录入与发布</span><strong>中</strong><em>中高</em><i>逐项</i><small>Eagle 子流程已完成</small></div></div></section><section id="progress" class="quant-section progress-section"><div class="section-code"><b>03</b><span>SYSTEM MAP<br/>全景完成度</span></div><div class="section-heading"><p>阶段采用多彩渐变 / 已完成 100% 显色 / 未完成 50% 淡显</p><h2>蓝图已经建立，<br/>AI 化仍处于早期阶段。</h2><p>橙色模块表示已有明确成果、规则或可复用技能；淡显模块仍处于规划和试运行阶段。整体成熟度采用加权评估，不再把“规划完成”直接等同于“AI 化完成”。</p></div><div class="layer-stack"><section class="system-layer"><div class="layer-title"><b>L0</b><div><h3>规划与治理层</h3><p>先看清工作，再定义 AI 的权限</p></div><span>5<!-- -->/<!-- -->5</span></div><div class="module-grid"><article class="module done"><div><span>01</span><b>✓ 已完成</b></div><h4>历史任务样本盘点</h4><p>2,126 条待办 / 93 个清单</p></article><article class="module done"><div><span>02</span><b>✓ 已完成</b></div><h4>日常工作内容图谱</h4><p>识别设计、商务、施工与经营活动</p></article><article class="module done"><div><span>03</span><b>✓ 已完成</b></div><h4>SOP 收益优先级</h4><p>12 项工作按收益、频次与风险排序</p></article><article class="module done"><div><span>04</span><b>✓ 已完成</b></div><h4>A—D 权限边界</h4><p>自动完成到禁止执行的四级制度</p></article><article class="module done"><div><span>05</span><b>✓ 已完成</b></div><h4>自我量化指标</h4><p>周期、停滞、返工、回款与 AI 通过率</p></article></div></section><section class="system-layer"><div class="layer-title"><b>L1</b><div><h3>管理入口层</h3><p>把每天发生的事情变成结构化数据</p></div><span>1<!-- -->/<!-- -->5</span></div><div class="module-grid"><article class="module planned"><div><span>01</span><b>○ 待建设</b></div><h4>每日任务驾驶舱</h4><p>今日三件事、卡点、逾期与等待</p></article><article class="module done"><div><span>02</span><b>✓ 已完成</b></div><h4>AI 协作日报</h4><p>A3 一页归档，并同步日报/周报网页</p></article><article class="module planned"><div><span>03</span><b>○ 待建设</b></div><h4>每周经营复盘</h4><p>网页周报同步规则已定义，待首次验证</p></article><article class="module planned"><div><span>04</span><b>○ 待建设</b></div><h4>客户反馈转任务单</h4><p>意见、负责人、依赖、造价与工期影响</p></article><article class="module planned"><div><span>05</span><b>○ 待建设</b></div><h4>项目进度自动识别</h4><p>通过文件归档状态判断阶段百分比</p></article></div></section><section class="system-layer"><div class="layer-title"><b>L2</b><div><h3>项目执行层</h3><p>让设计项目按同一套阶段门推进</p></div><span>1<!-- -->/<!-- -->6</span></div><div class="module-grid"><article class="module done"><div><span>01</span><b>✓ 已完成</b></div><h4>空间项目建项</h4><p>A—H 八阶段 / 35 个标准节点</p></article><article class="module planned"><div><span>02</span><b>○ 待建设</b></div><h4>完整新项目启动包</h4><p>任务树、访谈、计划、分工与风险清单</p></article><article class="module planned"><div><span>03</span><b>○ 待建设</b></div><h4>方案提报与 PPT</h4><p>品牌提案 HTML/PDF 已完成真实任务，待跨项目固化</p></article><article class="module planned"><div><span>04</span><b>○ 待建设</b></div><h4>图纸与清单检查</h4><p>版本、编号、矛盾、漏项与意见关闭</p></article><article class="module planned"><div><span>05</span><b>○ 待建设</b></div><h4>报价请款回款台账</h4><p>报价、发票、回款周期与毛利</p></article><article class="module planned"><div><span>06</span><b>○ 待建设</b></div><h4>项目收尾与归档</h4><p>结算、资料交付、复盘与经验回流</p></article></div></section><section class="system-layer"><div class="layer-title"><b>L3</b><div><h3>内容与知识层</h3><p>把重复操作沉淀成技能与资产</p></div><span>2<!-- -->/<!-- -->5</span></div><div class="module-grid"><article class="module done"><div><span>01</span><b>✓ 已完成</b></div><h4>网页图片 Eagle 归档</h4><p>网页图片采集、分组、下载与验证</p></article><article class="module done"><div><span>02</span><b>✓ 已完成</b></div><h4>定妆照宣发视频</h4><p>复制母版、换图、封面与质量检查</p></article><article class="module planned"><div><span>03</span><b>○ 待建设</b></div><h4>项目宣发内容矩阵</h4><p>品牌周边与公开页已试运行，待移动端验证</p></article><article class="module planned"><div><span>04</span><b>○ 待建设</b></div><h4>建模与 AI 渲染链</h4><p>真实流程已录制，素材、出图与失败重试待固化</p></article><article class="module planned"><div><span>05</span><b>○ 待建设</b></div><h4>材料供应商案例库</h4><p>材料、供应商、案例与评价持续回流</p></article></div></section></div><div class="progress-legend"><span><i class="solid-dot"></i>100% 显色：已形成成果、规则或技能</span><span><i class="fade-dot"></i>同阶段色彩 50% 淡显：尚未完成</span><b>24% AI MATURITY</b></div></section><section id="week" class="quant-section week-section"><div class="section-code inverse"><b>04</b><span>RECENT PROGRESS<br/>近期成果</span></div><div class="section-heading light-heading"><p>2026.07.12 — 2026.07.20</p><h2>第一阶段没有追求全自动，<br/>先把边界、入口和方法立起来。</h2></div><div class="week-summary"><article><b>1</b><span>总蓝图</span><p>12 项 SOP、四级权限、量化指标与 90 天计划</p></article><article><b>4</b><span>固定技能</span><p>协作日报、空间建项、Eagle 归档、宣发视频</p></article><article><b>6</b><span>A3 日报</span><p>07.13 / 07.16 / 07.17 / 07.18 / 07.19 / 07.20</p></article><article><b>35</b><span>项目节点</span><p>A—H 八个阶段的标准文件归档框架</p></article></div><div class="week-timeline"><article class="solid"><time>07.12</time><i></i><h3>蓝图建立</h3><p>完成 2,126 条历史待办和 93 个项目清单盘点，形成 12 项 SOP、四级权限和 90 天路线。</p></article><article class="solid"><time>07.13</time><i></i><h3>机制启动</h3><p>建立 AI 协作日报、晚间提醒和空间项目建项技能；35 个归档节点定稿。</p></article><article class="quiet"><time>07.14</time><i></i><h3>持续校准</h3><p>未形成单独日报归档。</p></article><article class="solid"><time>07.16</time><i></i><h3>视觉与知识</h3><p>完成视觉两步工作法、会议转知识和 20 张品牌项目成稿的归档验证。</p></article><article class="solid"><time>07.17</time><i></i><h3>资产生产线</h3><p>28 集、219 页来源进入统一编号与母版质量门，建立批量生产思路。</p></article><article class="solid"><time>07.18</time><i></i><h3>执行与验收</h3><p>任务合并、修片标准、实录转技能和基础故障排查进入闭环。</p></article><article class="solid"><time>07.19</time><i></i><h3>同步闭环</h3><p>进度展板上线；日报、成熟度核算、技能点亮与网页发布完成首次同步。</p></article><article class="solid"><time>07.20</time><i></i><h3>品牌与渲染</h3><p>品牌提案、周边概念、公开页与 30 分钟建模—渲染实录进入真实任务验证；移动端发布仍在校准。</p></article></div><div class="week-insight"><span>RECENT INSIGHT</span><h3>把失败与返工也写进流程，<br/>再让 AI 稳定执行。</h3><p>近期最重要的进步，是把品牌提案、公开页面与建模渲染放进真实任务验证，并保留人工阶段门、失败证据与设备验收。</p></div></section><section id="roadmap" class="quant-section roadmap-section"><div class="section-code"><b>05</b><span>90-DAY PLAN<br/>下一步路线</span></div><div class="section-heading"><p>下一阶段聚焦高收益入口</p><h2>未来 90 天，<br/>从记录走向经营闭环。</h2></div><div class="roadmap-grid"><article class="month current"><span>MONTH 01 · 当前</span><b>01</b><h3>建立管理入口</h3><ul><li>每日任务驾驶舱</li><li>客户反馈转任务单</li><li>完整新项目启动包</li></ul><div><i style="width:20%"></i><span>20%</span></div></article><article class="month future"><span>MONTH 02</span><b>02</b><h3>稳定标准生产</h3><ul><li>方案提报与 PPT</li><li>报价请款回款台账</li><li>项目宣发内容矩阵</li></ul><div><i style="width:0%"></i><span>0%</span></div></article><article class="month future"><span>MONTH 03</span><b>03</b><h3>形成质量闭环</h3><ul><li>图纸与材料清单检查</li><li>项目收尾与知识归档</li><li>周报月报及经营复盘</li></ul><div><i style="width:0%"></i><span>0%</span></div></article></div><div class="next-actions"><span>NEXT THREE BUILDS</span><article><b>01</b><h3>每日任务驾驶舱</h3><p>成为其余 AI 工作流的统一数据入口。</p></article><article><b>02</b><h3>客户反馈任务单</h3><p>减少修改意见遗漏和重复确认。</p></article><article><b>03</b><h3>完整项目启动包</h3><p>把现有目录技能扩展到计划、分工和风险。</p></article></div></section><section class="quant-section governance-section"><div class="section-code inverse"><b>06</b><span>CONTROL<br/>风险控制</span></div><div class="section-heading light-heading"><p>稳定性先于自动化率</p><h2>AI 权限越高，<br/>人工阶段门越清楚。</h2></div><div class="governance-grid"><article><b>A</b><h3>可自动完成</h3><p>分类、整理、格式转换、提醒与内部摘要。</p></article><article><b>B</b><h3>自动生成，你审批</h3><p>PPT、任务单、邮件、报价初稿与宣发内容。</p></article><article><b>C</b><h3>AI 分析，你决策</h3><p>设计取舍、供应商、造价、人员与工期承诺。</p></article><article class="redline"><b>D</b><h3>禁止 AI 自行执行</h3><p>付款、签约、正式发布、删除、工程签发与安全决定。</p></article></div><div class="metric-strip"><span>每周完成事项数</span><span>平均完成时间</span><span>项目停滞天数</span><span>客户修改轮次</span><span>按期交付率</span><span>回款周期</span><span>AI 参与比例</span><span>AI 一次通过率</span><span>实际节省时间</span></div></section><footer class="quant-footer"><img src="assets/embedded/bde38e40f56187899c9d.png" alt="Wish Studio"/><div><b>WISH STUDIO</b><span>WORKFLOW · AI SELF-REFINEMENT</span></div><p class="footer-slogan">Best Wish For You <small>所愿皆为你</small></p><span>记录结果 → 沉淀方法 → 固化技能 → 稳定交付</span></footer></main></body></html>
